@@ -4,3 +4,4 @@
 - [Doubly Linked List](./Doubly-Linked-List)
 - [Stack](./Stack)
 - [Queue](./Queue)
+- [Tree](./Tree)
